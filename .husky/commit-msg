@@ -1,0 +1,4 @@
+if ! grep -qE '^(:[a-zA-Z0-9_]+:)' "$1"; then                                                                                             
+    echo "Commit message must start with a Gitmoji!"                                                                                        
+    exit 1                                                                                                                                  
+fi                                                                                                                                        
